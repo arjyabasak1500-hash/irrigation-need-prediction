@@ -1,8 +1,11 @@
 # Irrigation Need Prediction
-### Machine Learning – Project Based Learning (PBL)
-*(Using Machine Learning)*
+
+## Machine Learning – Project Based Learning (PBL)
+### (Using Machine Learning)
 
 A Machine Learning project focused on predicting agricultural irrigation requirements using soil, crop, weather, and farm-management features. The project demonstrates how Machine Learning algorithms can analyze agricultural data and classify irrigation requirements into Low, Medium, and High categories.
+
+---
 
 ## Academic Information
 
@@ -15,6 +18,8 @@ A Machine Learning project focused on predicting agricultural irrigation require
 | Subject | Machine Learning |
 | Project Type | Project Based Learning (PBL) |
 | Project Topic | Machine Learning-Based Prediction System |
+
+---
 
 ## Project Overview
 
@@ -30,6 +35,8 @@ The project uses a Histogram-Based Gradient Boosting Classifier to classify irri
 
 The primary objective is to understand how Machine Learning can be applied to smart agriculture and support data-driven irrigation management.
 
+---
+
 ## Objectives
 
 - Understand practical applications of Machine Learning in agriculture.
@@ -43,6 +50,8 @@ The primary objective is to understand how Machine Learning can be applied to sm
 - Predict irrigation requirements for unseen test data.
 - Generate a Kaggle-compatible submission file.
 - Save the trained Machine Learning pipeline using Joblib.
+
+---
 
 ## Technologies Used
 
@@ -58,9 +67,11 @@ The primary objective is to understand how Machine Learning can be applied to sm
 - GitHub
 - PowerShell
 
-## 1. Irrigation Need Prediction
+---
 
-### Project Overview
+# 1. Irrigation Need Prediction
+
+## Project Overview
 
 A Machine Learning project focused on predicting irrigation requirements using agricultural data.
 
@@ -68,25 +79,38 @@ The system analyzes agricultural input features and predicts the irrigation requ
 
 The prediction system classifies irrigation requirements into Low, Medium, and High categories.
 
-### Dataset
+## Dataset
 
-**Dataset Name:** Kaggle Playground Series S6E4
+**Dataset Name:** Kaggle Playground Series – Season 6, Episode 4 (S6E4)
 
-**Source:** Kaggle – Playground Series S6E4
+**Dataset Platform:** Kaggle
 
-The project uses structured agricultural data containing numerical and categorical features.
+**Dataset Source:** [Kaggle – Playground Series S6E4](https://www.kaggle.com/competitions/playground-series-s6e4/data)
+
+### Dataset Description
+
+This project uses the Kaggle Playground Series S6E4 dataset, which is designed for predicting irrigation requirements.
+
+The dataset contains structured agricultural data with numerical and categorical features used to train a Machine Learning classification model.
+
+The objective is to predict irrigation requirements and classify them into three categories: Low, Medium, and High.
 
 ### Dataset Files
 
 The project uses the following CSV files:
 
-- `train.csv`
-- `test.csv` (optional)
-- `sample_submission.csv` (optional)
+- `train.csv` – Used for training and validation of the Machine Learning model.
+- `test.csv` – Used for generating predictions on unseen data.
+- `sample_submission.csv` – Provides the required format for Kaggle submission.
 
 **Training Dataset Shape:** 630,000 rows and 21 columns.
 
 **Target Variable:** `Irrigation_Need`
+
+**Target Categories:**
+- Low
+- Medium
+- High
 
 ### Dataset Features
 
@@ -99,41 +123,55 @@ The dataset contains:
 
 The ID column is excluded from model training.
 
-### Data Preprocessing
+### Dataset Availability
+
+The dataset is downloaded directly from Kaggle using the source link provided above.
+
+Due to file size, the original CSV dataset files are not included in this GitHub repository. Users need to download the dataset from Kaggle and place the required files inside the local `data/` directory.
+
+---
+
+## Data Preprocessing
 
 The following preprocessing operations are performed:
 
-1. Loading the training dataset.
-2. Exploring the dataset structure.
-3. Separating input features and target variable.
-4. Removing the ID column when present.
-5. Identifying numerical and categorical features.
-6. Performing stratified training and validation splitting.
-7. Encoding categorical features using `OrdinalEncoder`.
-8. Handling previously unseen categorical values.
-9. Preparing the features for Machine Learning model training.
+- Loading the training dataset.
+- Exploring the dataset structure.
+- Separating input features and target variable.
+- Removing the ID column when present.
+- Identifying numerical and categorical features.
+- Performing stratified training and validation splitting.
+- Encoding categorical features using `OrdinalEncoder`.
+- Handling previously unseen categorical values.
+- Preparing the features for Machine Learning model training.
 
-### Training and Validation Split
+## Training and Validation Split
 
 - Training Data: 80%
 - Validation Data: 20%
 - Split Strategy: Stratified
 - Random State: 42
 
-### Machine Learning Algorithm
+---
+
+## Machine Learning Algorithm
 
 **Histogram-Based Gradient Boosting Classifier**
 
 The project uses Scikit-learn's `HistGradientBoostingClassifier` for multi-class irrigation requirement classification.
 
-#### Model Configuration
+### Model Configuration
 
-- Maximum Iterations: 250
-- Learning Rate: 0.08
-- Class Weight: Balanced
-- Random State: 42
+| Parameter | Value |
+|---|---|
+| Maximum Iterations | 250 |
+| Learning Rate | 0.08 |
+| Class Weight | Balanced |
+| Random State | 42 |
 
-### Model Evaluation
+---
+
+## Model Evaluation
 
 The model is evaluated using:
 
@@ -165,7 +203,9 @@ The model is evaluated using:
 
 The two results represent separate training runs.
 
-### Model Saving
+---
+
+## Model Saving
 
 The trained Machine Learning pipeline is saved using Joblib.
 
@@ -175,7 +215,9 @@ The trained Machine Learning pipeline is saved using Joblib.
 
 The saved pipeline contains the fitted preprocessing and classification components.
 
-### Prediction and Submission Generation
+---
+
+## Prediction and Submission Generation
 
 The project supports prediction on an unseen Kaggle test dataset.
 
@@ -187,11 +229,15 @@ When `test.csv` is available, the training script generates:
 
 The submission file contains test IDs and their corresponding predicted irrigation categories.
 
+---
+
 ## Machine Learning Algorithm Summary
 
 | Project | Algorithm |
 |---|---|
 | Irrigation Need Prediction | Histogram-Based Gradient Boosting Classifier |
+
+---
 
 ## Model Evaluation Metrics
 
@@ -204,6 +250,8 @@ The project uses different evaluation metrics to analyze classification performa
 | Recall | Measures how many actual cases are identified correctly. |
 | F1-Score | Balances Precision and Recall. |
 | Classification Report | Provides class-wise evaluation metrics. |
+
+---
 
 ## Project Workflow
 
@@ -222,6 +270,8 @@ The project uses different evaluation metrics to analyze classification performa
 13. Saving the trained model.
 14. Generating predictions for test data.
 15. Creating the submission file.
+
+---
 
 ## How to Run
 
@@ -259,12 +309,17 @@ pip install -r requirements.txt
 
 ### 6. Add the Dataset
 
-Download the required Kaggle dataset and place the CSV files inside the `data/` directory.
+Download the required Kaggle dataset from the following link:
 
-Required files:
+https://www.kaggle.com/competitions/playground-series-s6e4/data
+
+Place the downloaded CSV files inside the `data/` directory.
+
+**Required files:**
 
 - `train.csv`
 - `test.csv` (optional)
+- `sample_submission.csv` (optional)
 
 ### 7. Execute the Training Script
 
@@ -274,11 +329,15 @@ python src/train.py --data-dir data --output-dir outputs
 
 The script automatically performs model training, validation, performance evaluation, model saving, and test-data prediction when available.
 
+---
+
 ## Install Required Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
+
+---
 
 ## Dataset Requirements
 
@@ -287,6 +346,8 @@ pip install -r requirements.txt
 - Sample Submission: `sample_submission.csv` (optional)
 
 The dataset files must be placed inside the local `data/` directory.
+
+---
 
 ## Repository Contents
 
@@ -310,15 +371,20 @@ irrigation-need-prediction/
     └── .gitkeep
 ```
 
+---
+
 ## Important Notes
 
 - The dataset is based on Kaggle Playground Series S6E4.
+- The original dataset can be downloaded from the official Kaggle competition page.
 - Large CSV dataset files are not included in the GitHub repository.
 - Trained model files and generated output files are excluded through `.gitignore`.
 - The reported validation accuracy values represent separate training runs.
 - Model performance may vary depending on the dataset and execution environment.
 - Validation performance does not guarantee identical results on unseen real-world agricultural data.
 - This project is developed for educational and Machine Learning experimentation purposes.
+
+---
 
 ## Conclusion
 
@@ -330,11 +396,22 @@ The project provides practical experience in dataset analysis, data preprocessin
 
 ---
 
-**Developed by:** Arjya Basak  
-**Student Code:** BWU/BCM/24/002  
-**Course:** BCA (MAWT)  
-**University:** Brainware University  
-**Subject:** Machine Learning  
+## Project Information
+
+**Developed by:** Arjya Basak
+
+**Student Code:** BWU/BCM/24/002
+
+**Course:** BCA (MAWT)
+
+**University:** Brainware University
+
+**Subject:** Machine Learning
+
 **Project Type:** Project Based Learning (PBL)
 
-**Machine Learning – Project Based Learning (PBL)**
+**Project Topic:** Machine Learning-Based Prediction System
+
+---
+
+### Machine Learning – Project Based Learning (PBL)
