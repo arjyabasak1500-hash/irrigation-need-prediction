@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset files (download separately from Kaggle)
+data/*.csv
+*.zip
+
+# Generated artifacts
+outputs/*
+!outputs/.gitkeep
+models/*
+!models/.gitkeep
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
